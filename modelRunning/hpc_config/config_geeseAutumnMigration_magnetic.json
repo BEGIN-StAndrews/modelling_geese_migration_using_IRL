@@ -1,0 +1,75 @@
+{
+  "track_root_dir": "set_trajectory_file_root_path",
+  "env_root_dir": "set_environmental_data_root_path",
+  "modelOutput_root_dir": "set_model_output_root_path",
+
+  "task_name": "/geeseAutumnMigration",
+  "sub_task_name": "/baseline_magnetic",
+  "data_name": "/geeseAutumnMigration",
+  "areaInfo": [108, 210, 2232, 12],
+  "time_str": [
+    ["15/08/2014  00:00:00", "15/11/2014  23:59:59"],
+    ["15/08/2015  00:00:00", "15/11/2015  23:59:59"],
+    ["15/08/2016  00:00:00", "15/11/2016  23:59:59"],
+    ["15/08/2017  00:00:00", "15/11/2017  23:59:59"],
+    ["15/08/2018  00:00:00", "15/11/2018  23:59:59"],
+    ["15/08/2019  00:00:00", "15/11/2019  23:59:59"],
+    ["15/08/2020  00:00:00", "15/11/2020  23:59:59"],
+    ["15/08/2021  00:00:00", "15/11/2021  23:59:59"],
+    ["15/08/2022  00:00:00", "15/11/2022  23:59:59"],
+    ["15/08/2023  00:00:00", "15/11/2023  23:59:59"],
+    ["15/08/2024  00:00:00", "15/11/2024  23:59:59"],
+    ["15/08/2025  00:00:00", "15/11/2025  23:59:59"]],
+  "proj_extent": [-80974.7, 10369025.3, 2638572.8, 7988572.8],
+
+  "dataset": "data.csv",
+  "feature_list": [
+    "coastDistance_distanceN_2D",
+    "DEM_elevation_2D",
+    "waterDistance_dis2landWater_2D",
+    "Geomagnetic_DeltaF-F_3D",
+    "Geomagnetic_DeltaI-I_3D",
+    "Wind_Tailwind-u100*v100_3D",
+    "Wind_Headwind-u100*v100_3D",
+    "Wind_CrosswindLeft-u100*v100_3D",
+    "Wind_CrosswindRight-u100*v100_3D"],
+  "sub_feature_list": [
+    "Geomagnetic_DeltaF-F_3D",
+    "Geomagnetic_DeltaI-I_3D"],
+  "n_state_features": 0,
+  "n_angle_features": 2,
+
+  "simuTrackNum": 100,
+  "simuMaxStep": 1.5,
+  
+  "irl_methodName": "/maxEnt/model",
+  "add_stay_indicator": true,
+  "irl_stateScale": "large",
+
+  "opt_eps": 0.0005,
+  "opt_maxIter": 400,
+  "opt_lr": 0.05,
+
+  "svf_gamma": 0.95,
+  "svf_eps": 0.01,
+
+  "actions": [
+    [-1, -1, 1, 0], [-1, 0, 1, 0], [-1, 1, 1, 0],
+    [0, -1, 1, 0],  [0, 0, 1, 0],  [0, 1, 1, 0],
+    [1, -1, 1, 0],  [1, 0, 1, 0],  [1, 1, 1, 0],
+    [-1, -1, 0, 0], [-1, 0, 0, 0], [-1, 1, 0, 0],
+    [0, -1, 0, 0],  [0, 1, 0, 0],
+    [1, -1, 0, 0],  [1, 0, 0, 0],  [1, 1, 0, 0]
+  ],
+
+  "angleNum": 9,
+  "timeStep_max": 2,
+  "stateTrans_block": 4000000,
+  "testSize": 0.3,
+  "valSize": 0,
+
+  "checkpoint_require" : 1,
+
+  "split_feature": 1
+
+}

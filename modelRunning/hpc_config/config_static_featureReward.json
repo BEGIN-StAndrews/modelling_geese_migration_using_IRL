@@ -1,0 +1,21 @@
+{
+  "csv_path": "set_model_output_root_path/geeseAutumnMigration/maxEnt/model/train/train.csv",
+  "mode": "feature_reward",
+  "output_suffix": "_featureReward",
+
+  "dict_features_path": "set_model_output_root_path/geeseAutumnMigration/maxEnt/dict_features",
+
+  "model_type": "static",
+  "model_path": "set_model_output_root_path/geeseAutumnMigration/maxEnt/model/train/omega.npy",
+  "feature_list": [
+    "coastDistance_distanceN_2D",
+    "DEM_elevation_2D",
+    "waterDistance_dis2landWater_2D",
+    "Geomagnetic_DeltaF-F_3D",
+    "Geomagnetic_DeltaI-I_3D",
+    "Wind_Tailwind-u100*v100_3D",
+    "Wind_Headwind-u100*v100_3D",
+    "Wind_CrosswindLeft-u100*v100_3D",
+    "Wind_CrosswindRight-u100*v100_3D"]
+
+}
